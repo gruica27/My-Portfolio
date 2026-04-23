@@ -1875,16 +1875,17 @@ article:last-child {
 }
 
 .image.fit {
-  display: block;
-  width: 100%;
+  width: 80%;
+  display: flex;
+  justify-content: center;
 }
 
 .image.featured {
-  display: block;
+  display: flex;
   width: 100%;
   margin: 0 0 2em 0;
+  justify-content: center;
 }
-
 .image.left {
   float: left;
   margin: 0 2em 2em 0;
